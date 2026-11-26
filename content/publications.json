@@ -1,0 +1,360 @@
+[
+  {
+    "id": "sparse-forcing",
+    "title": "Sparse Forcing: Native Trainable Sparse Attention for Real-time Autoregressive Diffusion Video Generation",
+    "authors": "Boxun Xu, Yuming Du, Zichang Liu, Siyu Yang, Ziyang Jiang, Siqi Yan, Rajasi Saha, Albert Pumarola, Wenchen Wang, Peng Li",
+    "year": 2026,
+    "venue": "Preprint",
+    "badge": "New",
+    "category": "generation",
+    "selected": true,
+    "summary": "Trainable sparse attention for efficient, long-horizon video generation.",
+    "image": "assets/images/sparse-forcing.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2604.21221"
+      },
+      {
+        "label": "Project",
+        "url": "https://boxunxu.top/SparseForcing/"
+      }
+    ]
+  },
+  {
+    "id": "sneakpeek",
+    "title": "SneakPeek: Future-Guided Instructional Streaming Video Generation",
+    "authors": "Cheeun Hong, German Barquero, Fadime Sener, Markos Georgopoulos, Edgar Schönfeld, Stefan Popov, Yuming Du, Oscar Mañas, Albert Pumarola",
+    "year": 2025,
+    "venue": "Preprint",
+    "badge": "",
+    "category": "generation",
+    "selected": false,
+    "summary": "Future-guided autoregressive diffusion for coherent, multi-step instructional videos.",
+    "image": "assets/images/sneakpeek.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2512.13019"
+      }
+    ]
+  },
+  {
+    "id": "ard",
+    "title": "Autoregressive Distillation of Diffusion Transformers",
+    "authors": "Yeongmin Kim, Sotiris Anagnostidis, Yuming Du, Edgar Schönfeld, Jonas Kohler, Markos Georgopoulos, Albert Pumarola, Ali Thabet, Artsiom Sanakoyeu",
+    "year": 2025,
+    "venue": "CVPR",
+    "badge": "Oral",
+    "category": "generation",
+    "selected": true,
+    "summary": "Distilling diffusion transformers into fast autoregressive generators.",
+    "image": "assets/images/ard.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2504.11295"
+      }
+    ]
+  },
+  {
+    "id": "flexdit",
+    "title": "FlexiDiT: Your Diffusion Transformer Can Easily Generate High-Quality Samples with Less Compute",
+    "authors": "Sotiris Anagnostidis, Gregor Bachmann, Yeongmin Kim, Jonas Kohler, Markos Georgopoulos, Artsiom Sanakoyeu, Yuming Du, Albert Pumarola, Ali Thabet, Edgar Schönfeld",
+    "year": 2025,
+    "venue": "CVPR",
+    "badge": "Highlight",
+    "category": "generation",
+    "selected": true,
+    "summary": "Adapting diffusion transformer computation to the needs of each denoising step.",
+    "image": "assets/images/flexdit.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2502.20126"
+      }
+    ]
+  },
+  {
+    "id": "judge",
+    "title": "Judge Decoding: Faster Speculative Sampling Requires Going Beyond Model Alignment",
+    "authors": "Gregor Bachmann, Sotiris Anagnostidis, Albert Pumarola, Markos Georgopoulos, Artsiom Sanakoyeu, Yuming Du, Edgar Schönfeld, Ali Thabet, Jonas Kohler",
+    "year": 2025,
+    "venue": "ICLR",
+    "badge": "Oral",
+    "category": "generation",
+    "selected": true,
+    "summary": "A different perspective on accelerating speculative generation.",
+    "image": "assets/images/judge.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2501.19309"
+      }
+    ]
+  },
+  {
+    "id": "moviegen",
+    "title": "Movie Gen: A Cast of Media Foundation Models",
+    "authors": "MovieGen team",
+    "year": 2024,
+    "venue": "Technical report",
+    "badge": "",
+    "category": "generation",
+    "selected": true,
+    "summary": "Foundation models for creating and editing video, with audio generation.",
+    "image": "assets/images/moviegen.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2410.13720"
+      }
+    ]
+  },
+  {
+    "id": "tokencut",
+    "title": "TokenCut: Segmenting Objects in Images and Videos with Self-supervised Transformer and Normalized Cut",
+    "authors": "Yangtao Wang, Xi Shen, Yuan Yuan, Yuming Du, Maomao Li, Shell Xu Hu, James L Crowley, Dominique Vaufreydaz",
+    "year": 2024,
+    "venue": "TPAMI",
+    "badge": "",
+    "category": "perception",
+    "selected": false,
+    "summary": "Unsupervised object discovery with self-supervised features and normalized cuts.",
+    "image": "assets/images/tokencut.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2209.00383"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/YangtaoWANG95/TokenCut_video"
+      }
+    ]
+  },
+  {
+    "id": "agrol",
+    "title": "Avatars Grow Legs: Generating Smooth Human Motion from Sparse Tracking Inputs with Diffusion Model",
+    "authors": "Yuming Du, Robin Kips, Albert Pumarola, Sebastian Starke, Ali Thabet, Artsiom Sanakoyeu",
+    "year": 2023,
+    "venue": "CVPR",
+    "badge": "",
+    "category": "motion",
+    "selected": true,
+    "summary": "Generating full-body motion from sparse tracking signals with diffusion.",
+    "image": "assets/images/agrol.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2304.08577"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/facebookresearch/AGRoL"
+      },
+      {
+        "label": "Project",
+        "url": "https://dulucas.github.io/agrol/"
+      }
+    ]
+  },
+  {
+    "id": "simlpe",
+    "title": "Back to MLP: A Simple Baseline for Human Motion Prediction",
+    "authors": "Wen Guo*, Yuming Du*, Xi Shen, Vincent Lepetit, Xavier Alameda-Pineda, Francesc Moreno-Noguer",
+    "year": 2023,
+    "venue": "WACV",
+    "badge": "",
+    "category": "motion",
+    "selected": true,
+    "summary": "A simple MLP baseline for human motion prediction.",
+    "image": "assets/images/simlpe.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2207.01567"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/dulucas/siMLPe"
+      }
+    ]
+  },
+  {
+    "id": "simdisco",
+    "title": "A Simple and Powerful Global Optimization for Unsupervised Video Object Segmentation",
+    "authors": "Georgy Ponimatkin, Nermin Samet, Yang Xiao, Yuming Du, Renaud Marlet, Vincent Lepetit",
+    "year": 2023,
+    "venue": "WACV",
+    "badge": "",
+    "category": "perception",
+    "selected": false,
+    "summary": "Global optimization for unsupervised video object segmentation.",
+    "image": "assets/images/simdisco.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2209.09341"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ponimatkin/ssl-vos"
+      }
+    ]
+  },
+  {
+    "id": "grasplikehuman",
+    "title": "Multi-Finger Grasping Like Humans",
+    "authors": "Yuming Du, Philippe Weinzaepfel, Vincent Lepetit, Romain Brégier",
+    "year": 2022,
+    "venue": "IROS",
+    "badge": "",
+    "category": "motion",
+    "selected": false,
+    "summary": "Learning natural multi-finger grasping behavior.",
+    "image": "assets/images/grasplikehuman.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2211.07304"
+      }
+    ]
+  },
+  {
+    "id": "pizza",
+    "title": "PIZZA: A Powerful Image-only Zero-Shot Zero-CAD Approach to 6DoF Tracking",
+    "authors": "Van Nguyen Nguyen*, Yuming Du*, Yang Xiao, Michael Ramamonjisoa, Vincent Lepetit",
+    "year": 2022,
+    "venue": "3DV",
+    "badge": "Oral",
+    "category": "motion",
+    "selected": false,
+    "summary": "Image-only, zero-shot 6DoF object tracking without CAD models.",
+    "image": "assets/images/pizza.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2209.07589"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/nv-nguyen/pizza"
+      }
+    ]
+  },
+  {
+    "id": "gbopt",
+    "title": "Learning to Better Segment Objects from Unseen Classes with Unlabeled Videos",
+    "authors": "Yuming Du, Yang Xiao, Vincent Lepetit",
+    "year": 2021,
+    "venue": "ICCV",
+    "badge": "",
+    "category": "perception",
+    "selected": false,
+    "summary": "Using unlabeled video to segment previously unseen object classes.",
+    "image": "assets/images/gbopt.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2104.12276"
+      },
+      {
+        "label": "Project",
+        "url": "https://dulucas.github.io/gbopt/"
+      }
+    ]
+  },
+  {
+    "id": "uvo",
+    "title": "1st Place UVO Open-World Segmentation Challenge Reports",
+    "authors": "Yuming Du, Wen Guo, Yang Xiao, Vincent Lepetit",
+    "year": 2021,
+    "venue": "ICCV challenge reports",
+    "badge": "1st place",
+    "category": "perception",
+    "selected": false,
+    "summary": "Winning entries in the image and video tracks of the UVO challenge.",
+    "image": "assets/images/uvo.webp",
+    "links": [
+      {
+        "label": "Image track",
+        "url": "https://arxiv.org/abs/2110.10239"
+      },
+      {
+        "label": "Video track",
+        "url": "https://arxiv.org/abs/2110.11661"
+      }
+    ]
+  },
+  {
+    "id": "posconst",
+    "title": "PoseContrast: Class-Agnostic Object Viewpoint Estimation in the Wild with Pose-Aware Contrastive Learning",
+    "authors": "Yang Xiao, Yuming Du, Renaud Marlet",
+    "year": 2021,
+    "venue": "3DV",
+    "badge": "Oral",
+    "category": "perception",
+    "selected": false,
+    "summary": "Pose-aware contrastive learning for object viewpoint estimation.",
+    "image": "assets/images/posconst.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2105.05643"
+      },
+      {
+        "label": "Code",
+        "url": "http://imagine.enpc.fr/~xiaoy/PoseContrast/"
+      }
+    ]
+  },
+  {
+    "id": "depthdisp",
+    "title": "Predicting Sharp and Accurate Occlusion Boundaries in Monocular Depth Estimation Using Displacement Fields",
+    "authors": "Michael Ramamonjisoa*, Yuming Du*, Vincent Lepetit",
+    "year": 2020,
+    "venue": "CVPR",
+    "badge": "",
+    "category": "perception",
+    "selected": false,
+    "summary": "Sharper depth boundaries through learned displacement fields.",
+    "image": "assets/images/depthdisp.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2002.12730"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/dulucas/Displacement_Field"
+      }
+    ],
+    "display_authors": "Yuming Du*, Michael Ramamonjisoa*, Vincent Lepetit",
+    "strikethrough_authors": [
+      "Michael Ramamonjisoa"
+    ]
+  },
+  {
+    "id": "sbpose",
+    "title": "Rethinking on Multi-stage Networks for Human Pose Estimation",
+    "authors": "Wenbo Li, Zhicheng Wang, Binyi Yin, Qixiang Peng, Yuming Du, Tianzi Xiao, Gang Yu, Hongtao Lu, Yichen Wei, Jian Sun",
+    "year": 2019,
+    "venue": "Technical report",
+    "badge": "COCO challenge winner",
+    "category": "perception",
+    "selected": false,
+    "summary": "Multi-stage networks for human pose estimation.",
+    "image": "assets/images/sbpose.webp",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/1901.00148"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/megvii-research/MSPN"
+      }
+    ]
+  }
+]
